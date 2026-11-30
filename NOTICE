@@ -1,0 +1,75 @@
+MyTranscriber
+Copyright (c) 2026 Claes (claessee). All rights reserved.
+
+================================================================================
+SOFTWARE DEPENDENCIES
+================================================================================
+
+MyTranscriber integrates the AnySpeechRecognizer Swift package developed by
+Matt (GitHub: mattt), licensed under the Apache License, Version 2.0:
+  https://github.com/mattt/AnySpeechRecognizer
+
+MyTranscriber also links transitive open-source Swift packages (including
+swift-huggingface, EventSource, swift-crypto, and swift-asn1). Complete
+license texts and upstream NOTICE files are included in THIRD-PARTY-NOTICES.md
+and the third-party-licenses/ directory distributed with this application.
+
+================================================================================
+SPEECH RECOGNITION MODELS (DOWNLOADED SEPARATELY ON USER REQUEST)
+================================================================================
+
+MyTranscriber does not bundle speech model weights inside the application.
+When you choose to download a model in Settings, the app downloads the Core ML
+conversion directly from Hugging Face. Each model remains governed by its
+respective upstream license:
+
+1. Parakeet Ultra
+   - Post-trained model: Moondream Parakeet Ultra
+     https://huggingface.co/moondream/parakeet-ultra
+   - Base model: NVIDIA Parakeet TDT 0.6B v3
+     https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+   - Core ML conversion (split into components and quantized): Mattt
+     https://huggingface.co/mattt/parakeet-ultra-coreml
+   - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+     https://creativecommons.org/licenses/by/4.0/
+
+2. Parakeet TDT 0.6B v3
+   - Base model: NVIDIA Parakeet TDT 0.6B v3
+     https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+   - Core ML conversion: Mattt
+     https://huggingface.co/mattt/parakeet-tdt-0.6b-v3-coreml
+   - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+     https://creativecommons.org/licenses/by/4.0/
+
+3. Parakeet Unified EN 0.6B
+   - Base model: NVIDIA Parakeet Unified EN 0.6B
+     https://huggingface.co/nvidia/parakeet-unified-en-0.6b
+   - Core ML conversion: Mattt
+     https://huggingface.co/mattt/parakeet-unified-en-0.6b-coreml
+   - License: NVIDIA Open Model License Agreement
+     https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/
+   - Attribution: Licensed by NVIDIA Corporation under the NVIDIA Open Model License
+
+4. Qwen3-ASR 0.6B and Qwen3-ASR 1.7B
+   - Base models: Alibaba / Qwen Team
+     https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+     https://huggingface.co/Qwen/Qwen3-ASR-1.7B
+   - Core ML conversions: Mattt
+     https://huggingface.co/mattt/qwen3-asr-0.6b-coreml
+     https://huggingface.co/mattt/qwen3-asr-1.7b-coreml
+   - License: Apache License, Version 2.0
+     https://www.apache.org/licenses/LICENSE-2.0
+
+5. Apple Speech
+   - Built-in macOS 26 Speech framework managed by Apple / macOS.
+
+================================================================================
+TRADEMARKS & NON-ENDORSEMENT
+================================================================================
+
+All product names, model names, and trademarks (including Apple, Core ML,
+NVIDIA, Parakeet, Moondream, Qwen, Alibaba, Hugging Face, and
+AnySpeechRecognizer) are the property of their respective owners and are used
+solely to identify upstream components. MyTranscriber is an independent
+application and is not endorsed by or affiliated with any upstream author or
+organization.
