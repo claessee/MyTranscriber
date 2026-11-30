@@ -5,16 +5,22 @@
 <h1 align="center">MyTranscriber</h1>
 
 <p align="center">
-  <strong>Private, instant voice dictation &amp; automatic audio transcription for your Mac.</strong><br />
-  100% on-device on Apple Silicon. No subscriptions. No cloud uploads. Free to download.
+  <strong>Speak, and it types. Privately, on your Mac.</strong><br />
+  Hold a key to dictate into any app, or drop recordings into a folder and get transcripts automatically.<br />
+  100% on-device on Apple Silicon. No account. No subscription. No cloud.
 </p>
 
 <p align="center">
-  <a href="https://github.com/claessee/MyTranscriber/releases/latest/download/MyTranscriber-1.0.0-arm64.dmg"><strong>⬇ Download MyTranscriber 1.0.0 for macOS (Apple Silicon)</strong></a>
+  <a href="https://github.com/claessee/MyTranscriber/releases/download/v1.0.0/MyTranscriber-1.0.0-arm64.dmg"><strong>⬇ Download MyTranscriber 1.0.0 for Mac — free</strong></a><br />
+  <sub>Apple Silicon · macOS 26 or later · 5 MB · Signed and notarized by Apple</sub>
+</p>
+
+<p align="center">
+  <a href="https://klarhetstudio.com/apps/mytranscriber">Website</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/claessee/MyTranscriber/releases">All Releases</a>
+  <a href="https://github.com/claessee/MyTranscriber/releases">Release notes</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/claessee/MyTranscriber/issues">Report an Issue</a>
+  <a href="https://github.com/claessee/MyTranscriber/issues">Report an issue</a>
 </p>
 
 <p align="center">
@@ -24,31 +30,57 @@
   <img src="https://img.shields.io/badge/Price-Free-15803d?style=flat-square" alt="Free" />
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/hero.png" width="880" alt="The MyTranscriber recording pill on a dark desktop: a red recording dot, a live voice-level waveform, 0:33 elapsed, a Locked badge for hands-free mode, and stop and cancel buttons" />
+</p>
+
 ---
 
-## Speak anywhere. Drop any recording. Stay completely private.
+## Why MyTranscriber?
 
-**MyTranscriber** lives quietly in your macOS menu bar and gives you two effortless ways to turn speech into text—powered by Apple Silicon's Neural Engine and GPU:
+- **Faster than typing.** Hold a key, say it, let go. Your words appear wherever your cursor is: email, notes, chat, code.
+- **Transcripts on autopilot.** Drop a meeting, interview or voice memo into a folder and a text file appears right beside it.
+- **Private by design.** Speech recognition runs on your Mac's Neural Engine or GPU. Your voice never leaves your computer.
+- **Genuinely free.** No account, no subscription, no ads, no tracking.
 
-### 1. Instant Global-Hotkey Dictation
-- **Hold to talk:** Hold **Right Option (`⌥`)** in any app, speak, and release—your words are transcribed locally and pasted right where your cursor is.
+---
+
+## Dictate into any app
+
+<p align="center">
+  <img src="assets/screenshots/settings-dictation.png" width="520" alt="MyTranscriber Settings, Dictation tab, with the global hotkey, hold to talk, double-tap to lock, auto-paste, clipboard restore, the recording pill, microphone choice and granted permissions" />
+</p>
+
+- **Hold to talk:** Hold **Right Option (`⌥`)** in any app, speak, and release. Your words are transcribed locally and pasted right where your cursor is.
 - **Double-tap for hands-free:** Double-tap the hotkey to lock recording for longer thoughts; press again to finish, or `Esc` to cancel.
-- **Custom shortcuts:** Pick from built-in presets (`Right ⌥`, `Left ⌥`, `Right ⌘`, `Fn`, `⌥Space`, `⌃⇧Space`) or record your own shortcut.
-- **Clean floating HUD:** Subtle pill overlay with live waveform, timer, and one-click stop/cancel.
-- **Smart clipboard restore:** Auto-pastes into your active app and restores whatever was previously on your clipboard.
-- **Microphone picker & history:** Choose any connected mic and copy any of your last 30 dictations anytime.
-
-### 2. Automatic Watched-Folder Transcription
-- **Drop audio, get `.txt`:** Point MyTranscriber at a folder once. Drop in recordings and a plain-text `.txt` transcript appears right beside each file.
-- **Never touches your originals:** Existing transcripts are never overwritten (`Meeting.txt` → `Meeting (2).txt`).
-- **Handles real-world formats:** MP3, M4A, WAV, AAC, AIFF/AIF, FLAC, and the audio track of MP4/MOV.
-- **Reliable & quiet:** Waits for files to finish copying, handles iCloud Drive downloads, tracks history across restarts, and optionally launches at login.
+- **Your shortcut, your way:** Pick a preset (`Right ⌥`, `Left ⌥`, `Right ⌘`, `Fn`, `⌥Space`, `⌃⇧Space`) or record your own.
+- **A pill that stays out of the way:** A small floating overlay shows your voice level and the time, with one-click stop and cancel.
+- **Your clipboard, untouched:** MyTranscriber pastes for you, then puts back whatever was on your clipboard before.
+- **Any microphone, plus history:** Choose any connected mic and copy any of your last 30 dictations.
 
 ---
 
-## Choose Your On-Device Speech Model
+## Turn recordings into text automatically
 
-Download and switch between **6 local speech models** directly in **Settings → Models**—with configurable memory retention so your model stays warm for instant dictation or unloads automatically when idle:
+<p align="center">
+  <img src="assets/screenshots/settings-folder-watcher.png" width="520" alt="MyTranscriber Settings, Folder Watcher tab, with a watched folder, status Monitoring, an empty queue and Launch at Login turned on" />
+</p>
+
+- **Drop audio, get `.txt`:** Point MyTranscriber at a folder once. Drop in recordings and a plain-text transcript appears beside each file.
+- **Your originals stay safe:** Recordings are never modified and existing transcripts are never overwritten (`Meeting.txt` → `Meeting (2).txt`).
+- **Real-world formats:** MP3, M4A, WAV, AAC, AIFF/AIF, FLAC, and the audio track of MP4/MOV.
+- **Set and forget:** Waits for files to finish copying, handles iCloud Drive downloads, remembers its progress across restarts, and can launch at login.
+
+---
+
+## Pick the speech model that fits
+
+<p align="center">
+  <img src="assets/screenshots/settings-models.png" width="420" alt="MyTranscriber Settings, Models tab, with Parakeet Ultra active and ready and more Parakeet models ready to download" />
+  <img src="assets/screenshots/settings-models-more.png" width="420" alt="MyTranscriber Settings, Models tab scrolled to the Qwen3-ASR multilingual models and Apple Speech" />
+</p>
+
+Download and switch between **6 on-device speech models** in **Settings → Models**. Keep your model warm for instant dictation, or let it unload when idle to free up memory:
 
 | Model | Engine | Languages | Download Size | License |
 | --- | --- | --- | --- | --- |
@@ -61,6 +93,16 @@ Download and switch between **6 local speech models** directly in **Settings →
 
 ---
 
+## Always one click away
+
+<p align="center">
+  <img src="assets/screenshots/menu.png" width="300" alt="MyTranscriber menu bar menu with Start Dictation, Copy Last Dictation, Settings and Quit" />
+</p>
+
+MyTranscriber lives in your menu bar, not your Dock. Start a dictation, copy your last one, or open Settings from a single menu.
+
+---
+
 ## Install in 30 Seconds
 
 ### Requirements
@@ -69,7 +111,7 @@ Download and switch between **6 local speech models** directly in **Settings →
 - ~614 MB – 2.36 GB of free space for the speech model(s) you download
 
 ### Steps
-1. **[Download `MyTranscriber-1.0.0-arm64.dmg`](https://github.com/claessee/MyTranscriber/releases/latest/download/MyTranscriber-1.0.0-arm64.dmg)** (signed with Apple Developer ID and notarized by Apple).
+1. **[Download `MyTranscriber-1.0.0-arm64.dmg`](https://github.com/claessee/MyTranscriber/releases/download/v1.0.0/MyTranscriber-1.0.0-arm64.dmg)** (signed with Apple Developer ID and notarized by Apple).
 2. Open the `.dmg` and drag **MyTranscriber** into **Applications**.
 3. Launch **MyTranscriber**—look for the microphone icon in your **menu bar** (top right, not the Dock).
 4. Open **Settings…** to download your preferred model and grant:
